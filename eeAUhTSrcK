@@ -1,0 +1,12 @@
+```python
+import random
+
+for i in range(10):
+    num1 = random.randint(1, 10)
+    num2 = random.randint(1, 10)
+
+    if num1 > num2:
+        print(f"{num1} is greater than {num2}")
+    else:
+        print(f"{num2} is greater than {num1}")
+```
